@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Fran</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Oswald&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        background-color: #f5e6ea;
+        font-family: 'Oswald', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .letter {
+        background: #fffafc;
+        width: 600px;
+        padding: 40px;
+        border: 2px solid #e6a4b4;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        background-image: repeating-linear-gradient(
+            to bottom,
+            transparent,
+            transparent 28px,
+            #f3c6cf 29px
+        );
+    }
+
+    h1 {
+        text-align: center;
+        color: #d66a8a;
+        margin-bottom: 20px;
+    }
+
+    .tofrom {
+        margin-bottom: 20px;
+        color: #c05a75;
+    }
+
+    .content {
+        color: #5c3a44;
+        line-height: 1.8;
+        white-space: pre-wrap;
+    }
+
+    .footer {
+        margin-top: 30px;
+        text-align: right;
+        color: #c05a75;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Background Music (Hidden YouTube Player) -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/2Vv-BfVoq4g?autoplay=1&loop=1&playlist=2Vv-BfVoq4g"
+frameborder="0" allow="autoplay">
+</iframe>
+
+<div class="letter">
+    <h1>For Fran</h1>
+
+    <div class="tofrom">
+        To: Fran<br>
+        From: Someone who really likes you
+    </div>
+
+    <div class="content">
+Dearest Love,
+
+Hey so I’ve been told I need to man up and make a move. I like you, like a shit ton. And honestly I’ve been holding that in for a while now.
+
+I love how you treat others with kindness and respect, like it’s just natural for you. You don’t even try and still manage to be one of the nicest people I’ve met. And somehow you always manage to make me smile, even on days where I really don’t feel like smiling at all.
+
+I catch myself actually looking forward to school just because I know there’s a chance I’ll see you. That alone says a lot, because school is not exactly the highlight of my life. But you being there makes it better.
+
+You’re genuinely so gorgeous, like it’s kind of unfair, and you’re sweet and hilarious on top of that. The way you talk, the way you laugh, all of it just sticks in my head longer than it probably should.
+
+I know you deserve WAYYYY more than an online confession. Like, seriously, something way better than this. But if I tried to say this in person I’d probably forget how to speak or just completely embarrass myself. I’d actually shit my pants talking to you in person, and you don’t deserve something awkward like that.
+
+You deserve something real, something meaningful. You deserve everything and more.
+
+I like you, Fran. I really do. And I guess this is me finally saying it instead of just thinking it.
+
+Will you be the Yuji to my Megumi 🥹 (Jjk ref)
+
+Okokokok but jokes aside, I hope this website is enough to convey my feelings for you. Even if it’s not perfect, it’s honest, and it’s all from me.
+    </div>
+
+    <div class="footer">
+        Date: Today
+    </div>
+</div>
+
+</body>
+</html>
